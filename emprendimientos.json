@@ -1,0 +1,829 @@
+[
+  {
+    "id": "6-latelieroohhobleasinc",
+    "nombre": "L’atelier Oohhobléas Inc.",
+    "categoria": "Alimentos, bebidas y gastronomía",
+    "pagina": 6,
+    "descripcion": "Es un emprendimiento que nace de nuestras raíces: somos santandereanos y traemos a Montreal el postre que nos caracteriza, las obleas. Nosotros mismos las hacemos de manera artesanal horneamos nuestras propias obleas, una a una y las armamos al momento con arequipe, queso, coco, mora, crema o chocolate brindando un servicio personalizado. No contamos con un local o espacio propio por el momento. En nuestras redes sociales vamos compartiendo cada semana donde vamos a estar cada fin de semana.",
+    "imagen": "imagenes/6.webp",
+    "enlaces": [
+      "mailto:Info@oohhobleas.ca",
+      "https://www.instagram.com/oohhobleas?utm_source=qr"
+    ],
+    "contacto": "Sandra Milena Garcia Perez",
+    "circunscripcion": "Quebec",
+    "correo": "Info@oohhobleas.ca",
+    "cobertura": "Montréal",
+    "redes": "https://www.instagram.com/oohhobleas?utm_source=qr",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Montreal",
+    "telefono": "5149912691",
+    "atencion": "Presencial"
+  },
+  {
+    "id": "7-saveurcolombienne",
+    "nombre": "Saveur Colombienne",
+    "categoria": "Alimentos, bebidas y gastronomía",
+    "pagina": 7,
+    "descripcion": "Por más de 16 años la familia Maldonado ha llevado a su mesa lo mejor de la gastronomía Colombiana, compartiendo cultura y creando comunidad en la provincia de Québec Un pedazo de Colombia en Canadá!",
+    "imagen": "imagenes/7.webp",
+    "enlaces": [
+      "mailto:cesar_maldonado@videotron.ca",
+      "https://www.sctraiteur.com/"
+    ],
+    "contacto": "Cesar Maldonado",
+    "circunscripcion": "Quebec",
+    "correo": "cesar_maldonado@videotron.ca",
+    "cobertura": "Laval",
+    "redes": "www.sctraiteur.com",
+    "nacionalidad": "Colombiano",
+    "ciudad": "Laval",
+    "telefono": "5147067730",
+    "atencion": "Presencial"
+  },
+  {
+    "id": "8-symarepas",
+    "nombre": "Sym Arepas",
+    "categoria": "Alimentos, bebidas y gastronomía",
+    "pagina": 8,
+    "descripcion": "Arepas artesanales de harina de maíz y yuca, rellenas con queso, bocadillo, carne o pollo.",
+    "imagen": "imagenes/8.webp",
+    "enlaces": [
+      "mailto:Smarepas@gmail.com",
+      "https://www.instagram.com/symarepas?utm_source=qr"
+    ],
+    "contacto": "Angy Caterine Sánchez Pecillo",
+    "circunscripcion": "Quebec",
+    "correo": "Smarepas@gmail.com",
+    "cobertura": "Montreal",
+    "redes": "https://www.instagram.com/symarepas?utm_source=qr",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Montreal",
+    "telefono": "5793686671",
+    "atencion": "Presencial"
+  },
+  {
+    "id": "9-lesalimentsdalevainc",
+    "nombre": "Les Aliments Daleva Inc.",
+    "categoria": "Alimentos, bebidas y gastronomía",
+    "pagina": 9,
+    "descripcion": "En Les Aliments Daleva Inc. nos dedicamos a la elaboración artesanal y comercialización de productos alimenticios colombianos congelados, preparados con ingredientes de calidad, recetas auténticas y procesos estandarizados. Ofrecemos chorizos santarrosanos, morcilla, arepas, empanadas y otros productos típicos colombianos, llevando a nuestros clientes en Quebec un pedacito de Colombia y el sabor de nuestra tierra.",
+    "imagen": "imagenes/9.webp",
+    "enlaces": [
+      "https://www.facebook.com/share/1FrrCJxpkH/",
+      "https://chorizosantarrosano.mtl"
+    ],
+    "contacto": "David Muñoz",
+    "ciudad": "Saint-Constant, QC, Canada, Quebec",
+    "redes": "https://www.facebook.com/share/1FrrCJxpkH/ Instagram chorizosantarrosano.mtl",
+    "circunscripcion": "Área metropolitana de Montréal",
+    "telefono": "4386222252 / 4389799636"
+  },
+  {
+    "id": "10-cafearomelatelierducafeinc",
+    "nombre": "Café&arôme l’atelier du café Inc.",
+    "categoria": "Alimentos, bebidas y gastronomía",
+    "pagina": 10,
+    "descripcion": "Somos una empresa familiar que importa café de especialidad bajo los principios del comercio justo. Lo tostamos y empacamos en la ciudad de Quebec.",
+    "imagen": "imagenes/10.webp",
+    "enlaces": [
+      "mailto:arismendylozada@cafe-arome.ca",
+      "https://www.cafe-arome.ca/"
+    ],
+    "contacto": "Arismendy Lozada",
+    "circunscripcion": "Quebec",
+    "correo": "arismendylozada@cafe-arome.ca",
+    "cobertura": "Canadá",
+    "redes": "Www.cafe-arome.ca",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Quebec",
+    "telefono": "15818595109",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "11-spiritueuxsancti",
+    "nombre": "Spiritueux Sancti",
+    "categoria": "Alimentos, bebidas y gastronomía",
+    "pagina": 11,
+    "descripcion": "Sancti es una agencia que trabaja en paralelo con la SAQ y nos dedicamos a la importación, marketing y distribución de vinos y licores latinoamericanos.",
+    "imagen": "imagenes/11.webp",
+    "enlaces": [
+      "mailto:Stevengss@hotmail.com",
+      "https://www.spiritueuxsancti.com/"
+    ],
+    "contacto": "Steven Gonzalez",
+    "circunscripcion": "Quebec",
+    "correo": "Stevengss@hotmail.com",
+    "redes": "www.spiritueuxsancti.com",
+    "nacionalidad": "Colombiano",
+    "ciudad": "Saint-Jerome",
+    "telefono": "4384988577"
+  },
+  {
+    "id": "12-callevelezcontemporaryart",
+    "nombre": "Calle Vélez Contemporary Art",
+    "categoria": "Arte, cultura y entretenimiento",
+    "pagina": 12,
+    "descripcion": "Marca de inspiración personal en la que combino mi obra artística con objetos utilitarios, como camisetas y bolsos. La obra, de tipo expresionista, se caracteriza por sus colores vivos y la inclusión de elementos naturales como plantas y animales.",
+    "imagen": "imagenes/12.webp",
+    "enlaces": [
+      "mailto:eduardojosecalle@gmail.com"
+    ],
+    "contacto": "Eduardo José Calle Vélez",
+    "circunscripcion": "Quebec",
+    "correo": "eduardojosecalle@gmail.com",
+    "nacionalidad": "Colombiano",
+    "ciudad": "Montréal",
+    "telefono": "2635669522"
+  },
+  {
+    "id": "13-grupodedanzaskumbe",
+    "nombre": "Grupo de danzas Kumbé",
+    "categoria": "Arte, cultura y entretenimiento",
+    "pagina": 13,
+    "descripcion": "Kumbé es un grupo de danzas folclóricas y salsa colombiana establecido en la ciudad de Quebec, cuyo objetivo es visibilizar y dar a conocer la riqueza de nuestro folclor, nuestra música y nuestras tradiciones. A través de la danza y la música, buscamos hacer de Kumbé un espacio vivo de transmisión y encuentro, donde celebramos nuestra cultura, nuestra identidad y nuestros valores. Kumbé quiere construir conexiones con la sociedad quebequense y con las comunidades de todo Canadá, compartiendo la riqueza de la cultura colombiana y promoviendo el intercambio cultural, la diversidad y el encuentro entre las diferentes comunidades. El grupo esta dirigido por Viviana Silva Rincón y Beatriz Lucumi Villegas.",
+    "imagen": "imagenes/13.webp",
+    "enlaces": [
+      "mailto:groupekumbe.direction@gmail.com",
+      "https://www.instagram.com/groupe_kumbe?stkn=MWNqdHA3Zjluejk5eQ=="
+    ],
+    "contacto": "Beatriz Elena Lucumi Villegas",
+    "circunscripcion": "Quebec",
+    "correo": "groupekumbe.direction@gmail.com",
+    "redes": "https://www.instagram.com/groupe_kumbe?stkn=MWNqdHA3Zjluejk5eQ==",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Quebec",
+    "telefono": "4182643980"
+  },
+  {
+    "id": "14-organismeartistiquetondoa",
+    "nombre": "Organisme artistique Tondoa",
+    "categoria": "Arte, cultura y entretenimiento",
+    "pagina": 14,
+    "descripcion": "Tondoa es una compañía de danza dedicada a la creación, producción y difusión de obras artísticas inspiradas en las tradiciones colombianas. A través de procesos de exploración, investigación y creación, fomentamos una expresión que es a la vez personal y comunitaria, en un espacio inclusivo y seguro, y compartimos nuestro trabajo en Montreal y sus alrededores.",
+    "imagen": "imagenes/14.webp",
+    "enlaces": [
+      "mailto:info@tondoa.ca",
+      "https://www.tondoa.ca/"
+    ],
+    "contacto": "Daniel Felipe Diaz Vargas",
+    "circunscripcion": "Quebec",
+    "correo": "info@tondoa.ca",
+    "redes": "www.tondoa.ca",
+    "nacionalidad": "Colombiano / Canadiense",
+    "ciudad": "Montreal",
+    "telefono": "5142163488"
+  },
+  {
+    "id": "15-lamaniguamtllatinband",
+    "nombre": "La Manigua MTL Latin Band",
+    "categoria": "Arte, cultura y entretenimiento",
+    "pagina": 15,
+    "descripcion": "Grupo musical latino Organización de eventos Alquiler de sonido",
+    "imagen": "imagenes/15.webp",
+    "enlaces": [
+      "mailto:oyateband@hotmail.com",
+      "https://www.instagram.com/lamaniguamtl?utm_source=qr"
+    ],
+    "contacto": "Aduax Méndez Quiroga",
+    "circunscripcion": "Quebec",
+    "correo": "oyateband@hotmail.com",
+    "redes": "https://www.instagram.com/lamaniguamtl?utm_source=qr",
+    "nacionalidad": "Colombiano",
+    "ciudad": "Montreal",
+    "telefono": "4388770340"
+  },
+  {
+    "id": "16-righteouspictures",
+    "nombre": "Righteous Pictures",
+    "categoria": "Arte, cultura y entretenimiento",
+    "pagina": 16,
+    "descripcion": "Empresa de producción de largometrajes, documentales y series de televisión",
+    "imagen": "imagenes/16.webp",
+    "enlaces": [
+      "mailto:vanessacaceresmesino@gmail.com",
+      "https://www.facebook.com/righteouspictures.production"
+    ],
+    "contacto": "Vanessa Caceres",
+    "circunscripcion": "Quebec",
+    "correo": "vanessacaceresmesino@gmail.com",
+    "cobertura": "Montreal",
+    "redes": "https://www.facebook.com/righteouspictures.production",
+    "nacionalidad": "Canadiense",
+    "ciudad": "Bromont",
+    "telefono": "4385022038",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "17-studioesencia",
+    "nombre": "Studio Esencia",
+    "categoria": "Arte, cultura y entretenimiento",
+    "pagina": 17,
+    "descripcion": "Studio Esencia es un café creativo y espacio de bienestar ubicado en Montréal, creado por una familia colombiana con el propósito de ofrecer un lugar donde el arte, la creatividad y el encuentro humano formen parte de la vida cotidiana. Nuestro concepto combina un café creativo, talleres artísticos, actividades de bienestar y proyectos comunitarios en un ambiente cálido, inclusivo y accesible. Las personas pueden visitarnos para tomar un café mientras realizan diferentes actividades artísticas de manera autónoma, participar en talleres guiados o asistir a encuentros y eventos diseñados para favorecer la conexión, la expresión y la creación de comunidad.",
+    "imagen": "imagenes/17.webp",
+    "enlaces": [
+      "mailto:elenazuluaga@hotmail.com",
+      "https://studioesencia.ca/"
+    ],
+    "contacto": "Luz Elena Zuluaga Gomez",
+    "circunscripcion": "Quebec",
+    "correo": "elenazuluaga@hotmail.com",
+    "atencion": "Presencial",
+    "redes": "https://studioesencia.ca/",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Montreal",
+    "cobertura": "Montréal"
+  },
+  {
+    "id": "18-milagrosmontrealcanada",
+    "nombre": "Milagros Montréal Canadá",
+    "categoria": "Belleza, salud y bienestar",
+    "pagina": 18,
+    "descripcion": "Venta de productos capilares colombianos",
+    "imagen": "imagenes/18.webp",
+    "enlaces": [
+      "mailto:karolina2910@hotmail.com"
+    ],
+    "contacto": "Carolina Villalba",
+    "circunscripcion": "Quebec",
+    "correo": "karolina2910@hotmail.com",
+    "redes": "https://www.instagram.com/milagrosscanada?knvt= MTdjenZ4cWpkeGd1Mw==",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Montréal",
+    "telefono": "4386803678"
+  },
+  {
+    "id": "19-yqhypnotherapie",
+    "nombre": "Yqhypnotherapie",
+    "categoria": "Belleza, salud y bienestar",
+    "pagina": 19,
+    "descripcion": "Como naturoterapeuta, ofrezco talleres grupales para mejorar la salud emocional, fisica y espiritual, donde combino diferentes técnicas como son la hipnosis, la meditación, la terapia del sonido, la sofrologia, la terapia binaural,el yoga y la danza intuitiva. Estos talleres son dirigidos por 4 profesionales expertos en la materia. También ofrezco sesiones individuales para el manejo del estrés, la ansiedad, la autoestima, control de habitos, entre otros. Pertenezco a la asociation de naturotherapeutes du Québec ANQ. Las sesiones individuales y talleres se realizan dentro y fuera de Montréal.",
+    "imagen": "imagenes/19.webp",
+    "enlaces": [
+      "mailto:Yqhypnotherapie@gmail.com",
+      "https://www.instagram.com/yqhypnotherapie?igsi=bDQ1YzRlcW5hY3pm"
+    ],
+    "contacto": "Yohaninka Mendez Quiroga",
+    "circunscripcion": "Quebec",
+    "correo": "Yqhypnotherapie@gmail.com",
+    "redes": "https://www.instagram.com/yqhy pnotherapie?igsi=bDQ1YzRlcW5hY3pm",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Montréal",
+    "telefono": "4388775009"
+  },
+  {
+    "id": "20-americanosmagazine",
+    "nombre": "Americanos Magazine",
+    "categoria": "Diseño, publicidad e impresión personalizada",
+    "pagina": 20,
+    "descripcion": "Americanos es la guía esencial para los latinos en Canadá: una revista impresa gratuita y una plataforma digital en español, hecha por y para la comunidad latinoamericana de Quebec y Ontario. Desde hace unos tres años contamos las historias de nuestra gente, damos visibilidad a los negocios y artistas latinos, y acompañamos a quienes construyen su vida en Canadá. Hemos estado presentes en más de 50 eventos comunitarios y fuimos el único medio en español acreditado en el Salon de l'Immigration de Montréal. Publicamos cuatro ediciones al año, con el respaldo de los consulados de Colombia, México y El Salvador, y de aliados comunitarios como QUETAL.",
+    "imagen": "imagenes/20.webp",
+    "enlaces": [
+      "mailto:linamarketing@americanos.ca"
+    ],
+    "contacto": "Lina Gaona",
+    "circunscripcion": "Quebec",
+    "correo": "linamarketing@americanos.ca",
+    "cobertura": "Todo Canada",
+    "redes": "americanos.ca",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Bogotá",
+    "telefono": "5147015328",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "21-artgraphicstudio",
+    "nombre": "Artgraphic Studio",
+    "categoria": "Diseño, publicidad e impresión personalizada",
+    "pagina": 21,
+    "descripcion": "Artgraphic Studio diseña, produce e instala avisos luminosos, impresión de gran formato, gráficos o lettering para ventanas y vehículos, señalización, banners, murales, letreros en neón y diferentes soluciones gráficas para interiores y exteriores. Nos especializamos en ayudar a los negocios a dar presencia a sus marcas, tanto en sus espacios físicos como en sus materiales promocionales. Trabajamos principalmente con emprendedores y empresas que quieren abrir, renovar o darle una imagen más profesional a su espacio.",
+    "imagen": "imagenes/21.webp",
+    "enlaces": [
+      "mailto:Info@artgraphicstudio.ca",
+      "https://www.instagram.com/artgraphicstudio.ca?stkn=d3U4NW16Z3hvYnk4"
+    ],
+    "contacto": "Sandra Carolina Sierra Bernal",
+    "circunscripcion": "Quebec",
+    "correo": "Info@artgraphicstudio.ca",
+    "cobertura": "Gran Montreal y ciudades cercanas",
+    "redes": "https://www.instagram.com/artgraphicstudio.ca?stkn=d3U4NW16Z3hvYnk4",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Montreal",
+    "telefono": "5142609223",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "22-luva",
+    "nombre": "LUVA",
+    "categoria": "Diseño, publicidad e impresión personalizada",
+    "pagina": 22,
+    "descripcion": "LUVA Visual es una marca de fotografía, branding y producción audiovisual con sede en Sherbrooke, Quebec, fundada y dirigida por una colombiana. Ofrece sesiones fotográficas para personas y familias (maternidad, retrato, eventos y bodas), fotografía para artistas y proyectos musicales, y servicios de identidad visual y contenido para pequeños negocios y emprendedores: marca, dirección de arte, fotografía comercial y producción de material audiovisual para redes sociales y web.",
+    "imagen": "imagenes/22.webp",
+    "enlaces": [
+      "https://www.luvavisual.com/",
+      "mailto:nt.duque@gmail.com"
+    ],
+    "contacto": "Natali Duque Yarce",
+    "ciudad": "Sherbrooke",
+    "telefono": "8738782077",
+    "redes": "www.luvavisual.com",
+    "circunscripcion": "Quebec",
+    "correo": "nt.duque@gmail.com"
+  },
+  {
+    "id": "23-paonartstudio",
+    "nombre": "Paon Art Studio",
+    "categoria": "Diseño, publicidad e impresión personalizada",
+    "pagina": 23,
+    "descripcion": "Paon Art Studio es un estudio ubicado en el sector de Charlesbourg, en la ciudad de Quebec, especializado en impresión personalizada, marcaje textil y creación de artículos promocionales. Dirigido a trabajadores autónomos, empresas, asociaciones y particulares, el taller combina un diseño estético depurado, de estilo minimalista con tecnologías de vanguardia para ofrecer productos duraderos y de alta calidad.",
+    "imagen": "imagenes/23.webp",
+    "enlaces": [
+      "mailto:Irinata.rds@gmail.com",
+      "https://www.paonartstudio.com/"
+    ],
+    "contacto": "Irina Natalia Rojas Rodriguez",
+    "circunscripcion": "Quebec",
+    "correo": "Irinata.rds@gmail.com",
+    "cobertura": "Toda Canadá",
+    "redes": "www.paonartstudio.com",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Quebec",
+    "telefono": "5817778293",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "24-moncococraft",
+    "nombre": "Mon Coco Craft",
+    "categoria": "Diseño, publicidad e impresión personalizada",
+    "pagina": 24,
+    "descripcion": "Mon coco craft es una empresa que se encarga de personalizar objetos como camisas, vasos, tazas a su gusto. Realizamos stickers para niños, tanto para el colegio como para sus fiestas de cumpleaños y caketoppers personalizados. También diseñamos tarjetas digitales e impresas.",
+    "imagen": "imagenes/24.webp",
+    "enlaces": [
+      "mailto:Moncococraft@gmail.com",
+      "https://www.instagram.com/moncococraft?igsi=MTA2YzVncThnb2tvZQ=="
+    ],
+    "contacto": "Diana Carolina Ramos Montoya",
+    "circunscripcion": "Quebec",
+    "correo": "Moncococraft@gmail.com",
+    "atencion": "Virtual",
+    "redes": "https://www.instagram.com/moncococraft?igsi=MTA2YzVncThnb2tvZQ==",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Brossard",
+    "telefono": "4388881936"
+  },
+  {
+    "id": "25-monsieurboite",
+    "nombre": "Monsieur Boîte",
+    "categoria": "Diseño, publicidad e impresión personalizada",
+    "pagina": 25,
+    "descripcion": "Monsieur Boîte – Atelier Créatif es un emprendimiento creativo dedicado al diseño y elaboración de productos personalizados, principalmente en madera y otros materiales, mediante técnicas de corte, grabado y personalización. La iniciativa nace con el propósito de transformar ideas y diseños en productos únicos que puedan utilizarse como regalos, elementos decorativos y detalles para ocasiones especiales. Nuestro trabajo se enfoca en crear productos personalizados que incorporen nombres, frases, diseños, símbolos y elementos representativos de las personas, familias, culturas y celebraciones. Entre nuestras creaciones se encuentran cajas y artículos decorativos personalizados, accesorios para celebraciones, identificadores, adornos y diferentes productos diseñados según las necesidades de cada cliente.",
+    "imagen": "imagenes/25.webp",
+    "enlaces": [
+      "mailto:rubenedu_2006@hotmail.com",
+      "https://www.instagram.com/monsieurboiteatelier?igsi=MWxvanZqc25xc204MQ%3D%3D&utm_source=qr"
+    ],
+    "contacto": "Ruben Eduardo Caipe Loaiza",
+    "circunscripcion": "Quebec",
+    "correo": "rubenedu_2006@hotmail.com",
+    "redes": "https://www.instagram.com/monsieurboiteatelier? igsi=MWxvanZqc25xc204MQ%3D%3D&utm_source=qr",
+    "nacionalidad": "Colombiano",
+    "ciudad": "Saint Georges de beauce",
+    "telefono": "5817611032"
+  },
+  {
+    "id": "26-mokanaswimwear",
+    "nombre": "MOKANÁ Swimwear",
+    "categoria": "Moda, joyería y accesorios",
+    "pagina": 26,
+    "descripcion": "MOKANÁ Swimwear es una tienda de vestidos de baño colombianos exclusivos, cuidadosamente seleccionados entre diseñadores y marcas colombianas, para dar a conocer Colombia a través de sus diseños, sus colores y la calidad de las telas. Y sobretodo hacer sentir a la mujer única, segura de si misma y hermosa.",
+    "imagen": "imagenes/26.webp",
+    "enlaces": [
+      "mailto:alanisfawcett@hotmail.com",
+      "https://mokanaswimwear.com"
+    ],
+    "contacto": "Wendy Fawcett",
+    "circunscripcion": "Quebec",
+    "correo": "alanisfawcett@hotmail.com",
+    "cobertura": "Québec",
+    "redes": "mokanaswimwear.com @mokana_swimwear",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Boisbriand",
+    "telefono": "5148138103",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "27-boutiquepassionbijoux",
+    "nombre": "Boutique Passion Bijoux",
+    "categoria": "Moda, joyería y accesorios",
+    "pagina": 27,
+    "descripcion": "Passion Bijoux es una boutique de joyería artesanal dedicada al diseño, selección y comercialización de pulseras, collares y aretes. La marca ofrece piezas elegantes y accesibles, elaboradas con materiales como piedras semipreciosas, acero inoxidable y cristales Swarovski. Su comercialización se realiza principalmente mediante una tienda en línea, redes sociales y participación en mercados y eventos artesanales en Canadá.",
+    "imagen": "imagenes/27.webp",
+    "enlaces": [
+      "mailto:monik74a@hotmail.com",
+      "https://boutiquepassionbijoux.com/"
+    ],
+    "contacto": "Monica López Martínez",
+    "circunscripcion": "Quebec",
+    "correo": "monik74a@hotmail.com",
+    "redes": "https://boutiquepassionbijoux.com/",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Saint-Amable",
+    "telefono": "4388750906"
+  },
+  {
+    "id": "28-bonniecharms",
+    "nombre": "Bonnie & Charms",
+    "categoria": "Moda, joyería y accesorios",
+    "pagina": 28,
+    "descripcion": "Collares y correas personalizables para perros, con charms intercambiables.",
+    "imagen": "imagenes/28.webp",
+    "enlaces": [
+      "mailto:alejandra2294@msn.com",
+      "https://www.instagram.com/bonnieandcharms?utm_source=qr"
+    ],
+    "contacto": "Maria Alejandra Carrillo Carrasco",
+    "circunscripcion": "Quebec",
+    "correo": "alejandra2294@msn.com",
+    "cobertura": "Todo Canadá",
+    "redes": "https://www.instagram.com/bonnieandcharms?utm_source=qr",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Brossard",
+    "telefono": "5149610976",
+    "atencion": "Virtual"
+  },
+  {
+    "id": "29-gustinebabycarriersinc",
+    "nombre": "Gustine Baby Carriers Inc.",
+    "categoria": "Moda, joyería y accesorios",
+    "pagina": 29,
+    "descripcion": "Gustine Baby Carriers es una empresa quebequense especializada en el diseño y la fabricación de productos para padres y sus hijos. Fundada en 2016 y con sede en Longueuil, la empresa diseña y fabrica localmente una gama de productos pensados para acompañar a las familias en su día a día, desde el embarazo hasta los primeros años del niño. Gustine ofrece principalmente portabebés, ropa de maternidad y de porteo, así como accesorios diseñados para brindar comodidad, practicidad y libertad de movimiento a los padres. Muchos de nuestros productos están pensados para adaptarse a las necesidades de las familias y acompañarlas durante las diferentes etapas de la crianza.",
+    "imagen": "imagenes/29.webp",
+    "enlaces": [
+      "mailto:info@gustinebabycarriers.com",
+      "https://www.facebook.com/gustinebaby"
+    ],
+    "circunscripcion": "Quebec",
+    "correo": "info@gustinebabycarriers.com",
+    "cobertura": "Longueuil",
+    "contacto": "Natalia Mejia",
+    "ciudad": "Longueuil",
+    "telefono": "4382233238",
+    "atencion": "Presencial",
+    "redes": "https://www.facebook.com/gustinebaby"
+  },
+  {
+    "id": "30-coutureportebonheurinc",
+    "nombre": "Couture Porte-Bonheur Inc.",
+    "categoria": "Moda, joyería y accesorios",
+    "pagina": 30,
+    "descripcion": "Couture Porte-Bonheur Inc. es una empresa de manufactura textil ubicada en Longueuil, en la región metropolitana de Montreal, Quebec. Contamos con un equipo multicultural de aproximadamente 30 empleados y ofrecemos un servicio integral de confección, desde el desarrollo del producto hasta su producción y preparación para la entrega. Trabajamos con una amplia variedad de productos textiles y podemos acompañar a nuestros clientes en las diferentes etapas de un proyecto: desarrollo y diseño, selección y abastecimiento de materiales, corte, confección, control de calidad, colocación de etiquetas y logos, empaque y preparación de pedidos para su envío. Nuestra capacidad de producción nos permite fabricar más de 15.000 unidades al mes, según el tipo de producto y de los requerimientos del proyecto.",
+    "imagen": "imagenes/30.webp",
+    "enlaces": [
+      "mailto:info@coutureportebonheur.com",
+      "https://www.facebook.com/CouturePorteBonheur"
+    ],
+    "nacionalidad": "Colombiana",
+    "ciudad": "Longueuil",
+    "telefono": "4382233238",
+    "atencion": "Presencial",
+    "redes": "https://www.facebook.com/CouturePorteBonheur",
+    "circunscripcion": "Quebec",
+    "correo": "info@coutureportebonheur.com",
+    "cobertura": "Longueuil"
+  },
+  {
+    "id": "31-lamaisonneeaccueilintegrationemploi",
+    "nombre": "La Maisonnée | Accueil Intégration Emploi",
+    "categoria": "Organizaciones comunitarias y sin fines de lucro",
+    "pagina": 31,
+    "descripcion": "La Maisonnée es una organización sin fines de lucro que, desde 1979, acompaña a las personas recién llegadas en su proceso de integración en Quebec. Ofrece servicios de acogida, orientación e integración socioprofesional, así como un acompañamiento personalizado en sus diferentes gestiones para facilitar su incorporación y desarrollo en el mercado laboral quebequense.",
+    "imagen": "imagenes/31.webp",
+    "enlaces": [
+      "mailto:paola.amariles@lamaisonnee.org",
+      "https://lamaisonnee.org/fr/"
+    ],
+    "contacto": "Paola Amariles",
+    "circunscripcion": "Quebec",
+    "correo": "paola.amariles@lamaisonnee.org",
+    "redes": "https://lamaisonnee.org/fr/",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Quebec",
+    "telefono": "5142713533"
+  },
+  {
+    "id": "32-cooperativadesolidaridadcemcolombianasenmovimiento",
+    "nombre": "Cooperativa de solidaridad CEM – Colombianas en Movimiento",
+    "categoria": "Organizaciones comunitarias y sin fines de lucro",
+    "pagina": 32,
+    "descripcion": "Colombianas en Movimiento (CEM) es una cooperativa de solidaridad creada por mujeres colombianas migrantes en Quebec. Trabajamos juntas para fortalecer la autonomía, la participación y el bienestar de las mujeres, creando redes de apoyo, espacios de encuentro y proyectos con enfoque de género, interculturalidad y justicia social. Promovemos la economía social como una forma de construir colectivamente oportunidades, bienestar y desarrollo sostenible para nuestra comunidad.",
+    "imagen": "imagenes/32.webp",
+    "enlaces": [
+      "mailto:colombianasenmovimiento@gmail.com"
+    ],
+    "contacto": "Paula Marcela Baracaldo Romero",
+    "circunscripcion": "Quebec",
+    "correo": "colombianasenmovimiento@gmail.com",
+    "cobertura": "Riviera sur de Montréal y Montreal",
+    "redes": "https://www.instagram.com/coopcem?dmpr=MTk3ZTYzNzNrMmVnbw==",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Longueuil",
+    "telefono": "5147708572",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "33-casadelamujerinmigrantelatina",
+    "nombre": "Casa de la Mujer Inmigrante Latina",
+    "categoria": "Organizaciones comunitarias y sin fines de lucro",
+    "pagina": 33,
+    "descripcion": "Somos una ONG cuya misión es apoyar a las mujeres inmigrantes latinoamericanas, así como a sus familias, en su autonomía, crecimiento personal y profesional y el desarrollo de redes sociales significativas.",
+    "imagen": "imagenes/33.webp",
+    "enlaces": [
+      "mailto:Info@mujerinmigrantelatina.com",
+      "https://www.facebook.com/share/1Em4iUvKFn/?mibextid=wwXIfr",
+      "https://www.instagram.com/mujerinmigrantelatina?obrf=ZDI4d2hhMmFnemYy&utm_source=qr",
+      "https://www.mujerinmigrantelatina.com/"
+    ],
+    "contacto": "Patricia Paris",
+    "circunscripcion": "Quebec",
+    "telefono": "4382283948",
+    "redes": "https://www.facebook.com/share/1Em4iUvKFn/?mibextid=wwXIfr https://www.instagram.com/mujerinmigrantelatina? obrf=ZDI4d2hhMmFnemYy&utm_source=qr https://www.mujerinmigrantelatina.com/",
+    "nacionalidad": "Colombiana",
+    "correo": "Info@mujerinmigrantelatina.com"
+  },
+  {
+    "id": "34-entretiennettoyagebensa",
+    "nombre": "Entretien & Nettoyage BENSA",
+    "categoria": "Servicios generales, turismo y transporte",
+    "pagina": 34,
+    "descripcion": "Prestación de servicios de limpieza comercial, industrial, oficinas, eventos, casas y apartamentos. Instalación de cortinas, tapetes y otros. Mantenimiento de plomeria básica, pintura y electricidad.",
+    "imagen": "imagenes/34.webp",
+    "enlaces": [
+      "mailto:bensanettoyage@gmail.com"
+    ],
+    "contacto": "Carlos Benítez Rodríguez",
+    "circunscripcion": "Quebec",
+    "correo": "bensanettoyage@gmail.com",
+    "nacionalidad": "Colombiano",
+    "ciudad": "Montréal",
+    "telefono": "4385288944"
+  },
+  {
+    "id": "35-gestionintegralxt",
+    "nombre": "Gestion Integral XT",
+    "categoria": "Servicios generales, turismo y transporte",
+    "pagina": 35,
+    "descripcion": "Como empresa profesional y responsable de control de plagas, nos esforzamos por ofrecer soluciones eficaces y sostenibles, utilizando técnicas de vanguardia y trabajando en colaboración con nuestros clientes. Nos enorgullece nuestra reputación como expertos en control de plagas y nos comprometemos a mantener un alto nivel de servicio para todos nuestros clientes.",
+    "imagen": "imagenes/35.webp",
+    "enlaces": [
+      "https://www.integralxt.ca/",
+      "mailto:erwin@integralxt.com"
+    ],
+    "contacto": "Erwin Yesid Ospina Salazar",
+    "ciudad": "Vaudreuil-Dorion",
+    "telefono": "5146388705",
+    "atencion": "Presencial",
+    "redes": "www.integralxt.ca",
+    "circunscripcion": "Quebec",
+    "correo": "erwin@integralxt.com",
+    "cobertura": "Montreal y alrededores"
+  },
+  {
+    "id": "36-transporteylogisticajustoatiempo",
+    "nombre": "Transporte y Logística Justo a Tiempo",
+    "categoria": "Servicios generales, turismo y transporte",
+    "pagina": 36,
+    "descripcion": "Servicios de transporte de carga y logística, además de mudanzas",
+    "imagen": "imagenes/36.webp",
+    "enlaces": [
+      "mailto:elcano0924@hotmail.com"
+    ],
+    "contacto": "John Freddy Osorio",
+    "circunscripcion": "Quebec",
+    "correo": "elcano0924@hotmail.com",
+    "nacionalidad": "Colombiano",
+    "ciudad": "Montreal",
+    "telefono": "2637707164"
+  },
+  {
+    "id": "37-agencedevoyagessolvacation",
+    "nombre": "Agence de voyages Solvacation",
+    "categoria": "Servicios generales, turismo y transporte",
+    "pagina": 37,
+    "descripcion": "Agencia de viajes",
+    "imagen": "imagenes/37.webp",
+    "enlaces": [
+      "mailto:alveiroos@hotmail.com",
+      "https://www.solvacation.ca/"
+    ],
+    "contacto": "Jose Alveiro Ospina",
+    "circunscripcion": "Quebec",
+    "correo": "alveiroos@hotmail.com",
+    "cobertura": "Todo Canadá",
+    "redes": "www.solvacation.ca",
+    "nacionalidad": "Colombiano",
+    "ciudad": "Brossard",
+    "telefono": "5146527538",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "38-cataloguevirtuel",
+    "nombre": "Catalogue Virtuel",
+    "categoria": "Servicios profesionales y consultoría",
+    "pagina": 38,
+    "descripcion": "Tu próxima oportunidad no llegará por casualidad. Brindamos a estudiantes y profesionales las herramientas que necesitan para tomar las riendas del siguiente paso en su carrera.",
+    "imagen": "imagenes/38.webp",
+    "enlaces": [
+      "mailto:Contact@cataloguevirtuel.com",
+      "https://cataloguevirtuel.com/"
+    ],
+    "contacto": "Luisa Juliana Rodriguez Duarte",
+    "circunscripcion": "Quebec",
+    "correo": "Contact@cataloguevirtuel.com",
+    "redes": "https://cataloguevirtuel.com/",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Montreal",
+    "telefono": "15148200237"
+  },
+  {
+    "id": "39-abogadoenelareadeinmigracionoctavioparedesperez",
+    "nombre": "Abogado en el área de inmigración (Octavio Paredes Pérez)",
+    "categoria": "Servicios profesionales y consultoría",
+    "pagina": 39,
+    "descripcion": "El Sr. Octavio Paredes Pérez es licenciado en Ciencias Políticas por la Universidad de York en Toronto y licenciado en Derecho por la Université Laval. Es miembro de la Orden del Barreau du Québec desde febrero de 2020. Desde el inicio de su carrera, el Sr. Paredes Pérez ha dedicado su práctica profesional al derecho de inmigración. Tras trabajar en una consulta privada, decidió fundar Paredes Avocat en noviembre de 2021.",
+    "imagen": "imagenes/39.webp",
+    "enlaces": [
+      "mailto:Octavioparedes@avocat.ca",
+      "https://paredesavocat.ca/"
+    ],
+    "contacto": "Octavio Paredes Pérez",
+    "circunscripcion": "Quebec",
+    "correo": "Octavioparedes@avocat.ca",
+    "cobertura": "Provincia de Quebec",
+    "redes": "https://paredesavocat.ca/",
+    "nacionalidad": "Colombiano",
+    "ciudad": "Quebec",
+    "telefono": "4188320202",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "40-palanteservices",
+    "nombre": "Palante Services",
+    "categoria": "Servicios profesionales y consultoría",
+    "pagina": 40,
+    "descripcion": "Servicios financieros Educación financiera Consultoría financiera",
+    "imagen": "imagenes/40.webp",
+    "enlaces": [
+      "https://www.palanteservices.com/",
+      "mailto:Geimysalamanca@gmail.com",
+      "https://www.instagram.com/palante_services?utm_source=ig_web_button_share_sheet&rpxt=ZDNlZDc0MzIxNw=="
+    ],
+    "contacto": "Geimy Salamanca",
+    "circunscripcion": "Quebec",
+    "telefono": "4384017412",
+    "atencion": "Mixta",
+    "redes": "www.palanteservices.com https://www.instagram.com/palante_services? utm_source=ig_web_button_share_sheet&rpxt=ZDNlZDc0MzIxNw==",
+    "nacionalidad": "Colombiana",
+    "correo": "Geimysalamanca@gmail.com",
+    "cobertura": "Montreal"
+  },
+  {
+    "id": "41-yeneaconseilgestioninc",
+    "nombre": "Yénéa Conseil & Gestion Inc.",
+    "categoria": "Servicios profesionales y consultoría",
+    "pagina": 41,
+    "descripcion": "Yénéa Conseil & Gestion es una firma de consultoría contable y administrativa que acompaña a emprendedores y pequeñas empresas en Canadá. Ofrecemos servicios de contabilidad, nómina, impuestos, facturación, presupuestos, flujo de caja y análisis financiero. Transformamos la información contable en una herramienta estratégica para facilitar la toma de decisiones y promover el crecimiento sostenible de cada negocio.",
+    "imagen": "imagenes/41.webp",
+    "enlaces": [
+      "https://www.yenea.ca/",
+      "mailto:Ycarolinagmarciales@hotmail.con"
+    ],
+    "contacto": "Yenny Carolina Gordillo Marciales",
+    "ciudad": "Saint Hubert",
+    "telefono": "5144364092",
+    "atencion": "Mixta",
+    "redes": "www.yenea.ca",
+    "circunscripcion": "Quebec",
+    "correo": "Ycarolinagmarciales@hotmail.con",
+    "cobertura": "Canadá"
+  },
+  {
+    "id": "42-ecomptinc",
+    "nombre": "E-Compt Inc.",
+    "categoria": "Servicios profesionales y consultoría",
+    "pagina": 42,
+    "descripcion": "Bufete de contadores profesionales certificados (CPA auditora). Ofrecemos servicios a las pymes (PME) en todo el ciclo contable, desde la contabilidad mensual, declaraciones de TPS-TVQ, DAS hasta los impuestos de sociedades y estados financieros. También ofrecemos consultorías para estrategias fiscales y optimización financiera de las empresas, así como todo otro tipo de consultoría contable.",
+    "imagen": "imagenes/42.webp",
+    "enlaces": [
+      "mailto:gguevara@ecompt.ca",
+      "https://www.instagram.com/ecomptsc?stkn=c3AwcmV6azV2dHk5&utm_source=qr"
+    ],
+    "contacto": "Ginette Eleni Andrea Guevara Betancourth",
+    "circunscripcion": "Quebec",
+    "correo": "gguevara@ecompt.ca",
+    "cobertura": "Gran región de Montreal",
+    "redes": "https://www.instagram.com/ecomptsc?stkn=c3AwcmV6azV2dHk5&utm_source=qr",
+    "nacionalidad": "Colombiana",
+    "ciudad": "Laval",
+    "telefono": "5145584405",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "43-londonocounseling",
+    "nombre": "Londono Counseling",
+    "categoria": "Servicios profesionales y consultoría",
+    "pagina": 43,
+    "descripcion": "Londono Counseling es un gabinete que ofrece servicios a las familias en conflicto de separación que necesitan desarrollar habilidades de coparentalidad. Además, ofrecemos capacitaciones y asesorías a profesionales del área psicosocial de la provincia de Quebec.",
+    "imagen": "imagenes/43.webp",
+    "enlaces": [
+      "mailto:sandra.pat.londono@gmail.com",
+      "https://www.instagram.com/londono.counseling/"
+    ],
+    "contacto": "Sandra Patricia Londoño Lerma",
+    "circunscripcion": "Quebec",
+    "correo": "sandra.pat.londono@gmail.com",
+    "redes": "https://www.instagram.com/londono.counseling/",
+    "nacionalidad": "Colombiana·Canadiense",
+    "ciudad": "Montreal",
+    "telefono": "5142615647"
+  },
+  {
+    "id": "44-groupeimmobiliermorenoinc",
+    "nombre": "Groupe Immobilier Moreno Inc.",
+    "categoria": "Servicios profesionales y consultoría",
+    "pagina": 44,
+    "descripcion": "Saulo Moreno Torres, fundador de Groupe Immobilier Moreno, es un profesional en administración con experiencia en el sector bancario y financiero. Cuenta con varios años de experiencia en el sector inmobiliario, qu comparte con pasión con cada miembro de su equipo.",
+    "imagen": "imagenes/44.webp",
+    "enlaces": [
+      "mailto:saulomorenotorres1@gmail.com",
+      "https://groupeimmobiliermoreno.com/"
+    ],
+    "contacto": "Saulo Moreno Torres",
+    "circunscripcion": "Quebec",
+    "correo": "saulomorenotorres1@gmail.com",
+    "cobertura": "Provincia de Quebec, Grand Montreal",
+    "redes": "https://groupeimmobiliermoreno.com/",
+    "nacionalidad": "Colombiano y Canadiense",
+    "ciudad": "Montreal",
+    "telefono": "5142452347",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "45-marthaortegarecrutementdecadres",
+    "nombre": "Martha Ortega – Recrutement de cadres",
+    "categoria": "Servicios profesionales y consultoría",
+    "pagina": 45,
+    "descripcion": "1. Identificar talentos para cargos ejecutivos y llevar a cabo el proceso de reclutamiento completo 2. Identificar personas con formaciones y experiencias específicas en Colombia que deseen venir a trabajar temporalmente en Québec con contratos de 3 años y gran posibilidad de solicitar visa de residencia. Todo bajo el Acuerdo de Libre Comercio entre Canadá y la República de Colombia.",
+    "imagen": "imagenes/45.webp",
+    "enlaces": [
+      "mailto:recrutement@marthaortega.ca",
+      "https://marthaortega.ca/"
+    ],
+    "circunscripcion": "Quebec",
+    "correo": "recrutement@marthaortega.ca",
+    "cobertura": "Gran Montreal para todo el Canada",
+    "redes": "https://marthaortega.ca/",
+    "ciudad": "Terrebonne",
+    "telefono": "5147136725",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "46-cgintel",
+    "nombre": "Cgintel",
+    "categoria": "Tecnología, energía y medio ambiente",
+    "pagina": 46,
+    "descripcion": "CGINTEL es una empresa colombo-canadiense especializada en tecnologías emergentes, drones (UAS/RPAS), inteligencia geoespacial y soluciones para sectores como infraestructura, minería, energía y agricultura. Promovemos la transferencia de conocimiento y la cooperación tecnológica entre Colombia, Latinoamérica y Canadá mediante capacitación, consultoría y desarrollo de soluciones innovadoras.",
+    "imagen": "imagenes/46.webp",
+    "enlaces": [
+      "mailto:Giovacepeda@me.com",
+      "https://www.cgintel.com/",
+      "https://beacons.ai/cginteldrones"
+    ],
+    "contacto": "Giovanny Cepeda",
+    "circunscripcion": "Quebec",
+    "correo": "Giovacepeda@me.com",
+    "cobertura": "Montreal, Quebec City",
+    "redes": "www.cgintel.com @cginteldrones beacons.ai/cginteldrones",
+    "nacionalidad": "Colombiano",
+    "ciudad": "Montreal",
+    "telefono": "5147012860",
+    "atencion": "Mixta"
+  },
+  {
+    "id": "47-danielcastillo",
+    "nombre": "Daniel Castillo",
+    "categoria": "Tecnología, energía y medio ambiente",
+    "pagina": 47,
+    "descripcion": "Construcción de centros de datos y compra de energia a Hydro-Quebec como gran consumidor.",
+    "imagen": "imagenes/47.webp",
+    "enlaces": [
+      "mailto:daniel@megawattcanada.com"
+    ],
+    "nacionalidad": "Colombiano",
+    "ciudad": "Quebec",
+    "telefono": "5815744499",
+    "atencion": "Mixta",
+    "circunscripcion": "Quebec",
+    "correo": "daniel@megawattcanada.com",
+    "cobertura": "Saguenay, Les Escoumins, QC"
+  }
+]
